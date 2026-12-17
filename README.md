@@ -1,0 +1,26 @@
+# thegrizzlyjs-OFPMOPS-DeepWiki
+
+## Content Index
+
+- [1-Overview](1-Overview.md)
+- [1.1-Getting-Started-&-CLI-Entrypoints](1.1-Getting-Started-&-CLI-Entrypoints.md)
+- [1.2-Configuration-&-Domain-Models](1.2-Configuration-&-Domain-Models.md)
+- [2-Aerodynamics,-Propulsion-&-Structural-Physics](2-Aerodynamics,-Propulsion-&-Structural-Physics.md)
+- [2.1-Parametric-Wing-Geometry,-VLM-Aerodynamics-&-I-O](2.1-Parametric-Wing-Geometry,-VLM-Aerodynamics-&-I-O.md)
+- [2.2-Mass-Breakdown,-Balance-&-Structural-Sizing](2.2-Mass-Breakdown,-Balance-&-Structural-Sizing.md)
+- [2.3-Propulsion-Models-(BEMT,-Froude,-EDF-&-Micro-Turbines)](2.3-Propulsion-Models-(BEMT,-Froude,-EDF-&-Micro-Turbines).md)
+- [3-Optimization,-Evaluation-&-Service-Layer](3-Optimization,-Evaluation-&-Service-Layer.md)
+- [3.1-Design-Evaluation,-Constraints-&-Independent-Validation](3.1-Design-Evaluation,-Constraints-&-Independent-Validation.md)
+- [3.2-NSGA-II-Multi-Objective-Optimization-&-Pareto-Selection](3.2-NSGA-II-Multi-Objective-Optimization-&-Pareto-Selection.md)
+- [3.3-Service-Layer-Orchestrator](3.3-Service-Layer-Orchestrator.md)
+- [4-3D-Geometry,-CAD-&-CFD-Validation-Pipeline](4-3D-Geometry,-CAD-&-CFD-Validation-Pipeline.md)
+- [4.1-3D-Geometry-Reconstruction,-Meshing-&-CAD-Export](4.1-3D-Geometry-Reconstruction,-Meshing-&-CAD-Export.md)
+- [4.2-SU2-&-OpenFOAM-CFD-Runner-&-Meshing](4.2-SU2-&-OpenFOAM-CFD-Runner-&-Meshing.md)
+- [5-Desktop-Studio-GUI](5-Desktop-Studio-GUI.md)
+- [5.1-Workspace-Orchestration,-Workers-&-System-Telemetry](5.1-Workspace-Orchestration,-Workers-&-System-Telemetry.md)
+- [5.2-3D-Studio-Viewport,-Editors-&-Custom-Widgets](5.2-3D-Studio-Viewport,-Editors-&-Custom-Widgets.md)
+- [5.3-Main-Window-&-Feature-Tabs](5.3-Main-Window-&-Feature-Tabs.md)
+- [6-Testing,-CI-CD-&-Packaging](6-Testing,-CI-CD-&-Packaging.md)
+- [6.1-Test-Suite,-Headless-Verification-&-Static-Analysis](6.1-Test-Suite,-Headless-Verification-&-Static-Analysis.md)
+- [6.2-PyInstaller-Packaging-&-Automated-Releases](6.2-PyInstaller-Packaging-&-Automated-Releases.md)
+- [7-Glossary](7-Glossary.md)
